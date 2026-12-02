@@ -2,6 +2,16 @@
 
 All notable changes to 76Radio are recorded here. The first public version is 0.1.0.
 
+## 0.4.0
+
+### Compatibility
+
+- Checked against Fallout 76 1.7.28.11 and xScal 0.5.39. The plugin interface (ABI 5) is unchanged and the module loads without changes.
+
+### Radio
+
+- The README states that Ogg Vorbis and Opus streams need the Microsoft Store media extensions (Web Media Extensions and Opus Media Extension). Without them Windows cannot open those stations.
+
 ## 0.3.0
 
 ### HUD card

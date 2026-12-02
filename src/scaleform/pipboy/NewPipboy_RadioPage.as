@@ -45,7 +45,7 @@ package
       private static const PANEL_COLOR:uint = 16777215;
       private static const PANEL_DISABLED_COLOR:uint = 0x555555;
       private static const POLL_INTERVAL:uint = 250;
-      private static const RELAY_BUILD:String = "0.3.0";
+      private static const RELAY_BUILD:String = "0.4.0";
       private static const THEME_STORAGE_NAME:String = "r76radio.theme";
 
       private static const DIAG_STORAGE_NAME:String = "r76radio.diag";

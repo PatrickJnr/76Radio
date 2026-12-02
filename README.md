@@ -135,7 +135,7 @@ The package ships a starter list of 20 stations so the tab is populated on first
 
 - `name` is the text shown in the list and may contain any characters. Add the matching [language archive](#language-archives) if the font does not show them. Quote marks and backslashes must be escaped as `\"` and `\\`.
 - `streamurl` must start with `http://` or `https://`. Entries with no name, a bad address or a repeated address are skipped, and the rest of the list still loads. At most 256 stations are read.
-- Direct HTTP and HTTPS audio streams that Windows can play (MP3, AAC, Ogg), M3U and M3U8 playlists and PLS playlists are accepted. Playlists are followed through redirects and each entry is tried in turn, within limits of 256 KB, 32 entries, two levels and five redirects.
+- Direct HTTP and HTTPS audio streams that Windows can play (MP3 and AAC; Ogg Vorbis and Opus only when Windows has the free "Web Media Extensions" and "Opus Media Extension" from the Microsoft Store), M3U and M3U8 playlists and PLS playlists are accepted. Playlists are followed through redirects and each entry is tried in turn, within limits of 256 KB, 32 entries, two levels and five redirects.
 - HLS playlists are handed to Windows unchanged and carry no ICY metadata.
 
 Whether a given station URL stays online is outside the mod's control, and the starter list is not a guarantee. A station that cannot be reached shows `FAILED`, and the list then marks it `[OFFLINE]`. The mark is kept between sessions in `Data\modsdata\76radio\r76radio.health.json`, and it is removed the next time that station plays. It is only a hint: you can still select the station and try again. Delete the file to clear every mark.

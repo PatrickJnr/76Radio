@@ -36,7 +36,7 @@ package
       private static const RELAY_STORAGE_NAME:String = "r76radio.relay";
       private static const THEME_STORAGE_NAME:String = "r76radio.theme";
       private static const POLL_MS:int = 200;
-      private static const RELAY_BUILD:String = "0.3.0";
+      private static const RELAY_BUILD:String = "0.4.0";
       private static const STATE_POLL_TICKS:int = 10;
       private static const MINI_WIDTH:Number = 340;
       private static const MINI_HEIGHT:Number = 92;

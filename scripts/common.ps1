@@ -314,7 +314,7 @@ function Get-XScalState {
     if ($result.logPresent) {
         $head = Get-Content -LiteralPath $log -TotalCount 12 -ErrorAction SilentlyContinue
         foreach ($line in $head) {
-            if ($line -match 'xScal v([0-9.]+)') {
+            if ($line -match 'xScal v([0-9.]+)' -or $line -match '\bversion: ([0-9.]+)') {
                 $result.version = $Matches[1]
                 $result.extenderVersion = $Matches[1]
             }
