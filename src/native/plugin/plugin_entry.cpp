@@ -18,7 +18,7 @@
 
 namespace {
 
-constexpr std::string_view kPluginVersion = "0.4.0";
+constexpr std::string_view kPluginVersion = "0.4.1";
 constexpr char kPluginId[] = "patrickjnr_76radio";
 constexpr char kPluginName[] = "76Radio";
 

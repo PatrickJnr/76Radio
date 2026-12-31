@@ -40,3 +40,4 @@ src/scaleform/hud/com/
 release/
 assets/branding/*
 !assets/branding/banner.png
+!assets/branding/plugin-picture.png

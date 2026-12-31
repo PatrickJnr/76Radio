@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.25)
 
-project(76Radio VERSION 0.4.0 LANGUAGES CXX)
+project(76Radio VERSION 0.4.1 LANGUAGES CXX)
 
 if(NOT WIN32)
     message(FATAL_ERROR "76Radio builds only for Windows")
@@ -113,6 +113,11 @@ if(BUILD_XSCAL_PLUGIN)
 
     xscal_add_plugin(radio76_plugin
         OUTPUT_NAME 76Radio
+        NAME "76Radio"
+        AUTHOR "Patrick Jr."
+        DESCRIPTION "Control Spotify and play internet radio from the Pip-Boy RADIO page, with track details, artwork and a now-playing HUD card."
+        VERSION "${PROJECT_VERSION}"
+        PICTURE assets/branding/plugin-picture.png
         SOURCES src/native/plugin/plugin_entry.cpp)
 
     target_link_libraries(radio76_plugin PRIVATE radio76_channel radio76_settings shell32)

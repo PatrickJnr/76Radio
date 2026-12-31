@@ -2,6 +2,13 @@
 
 All notable changes to 76Radio are recorded here. The first public version is 0.1.0.
 
+## 0.4.1
+
+### Compatibility
+
+- Checked against Fallout 76 1.7.28.16 and xScal 0.7.46. The plugin uses none of the Windows functions that xScal blocks from 0.7.46, and the plugin interface (ABI 5) is unchanged.
+- Built with the xScal 0.7.46 SDK. The XSCAL PLUGINS menu now has a name, author, description and picture for 76Radio.
+
 ## 0.4.0
 
 ### Compatibility
